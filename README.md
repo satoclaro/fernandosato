@@ -4,16 +4,16 @@ Página web informativa e responsiva criada para orientar os clientes sobre como
 
 ## Conteúdo do Pacote
 
-* `index.html`: Página web de arquivo único contendo toda a estrutura HTML, estilização CSS responsiva, foto embutida e interatividade JavaScript.
+* `index.html`: Página web de arquivo único contendo toda a estrutura HTML, estilização CSS responsiva, foto e ícone embutidos e interatividade JavaScript.
 * `README.md`: Documentação de uso, estrutura e histórico de versões do projeto.
 
-## Alterações Realizadas (Versão 1.3)
+## Alterações Realizadas (Versão 1.4)
 
-* **Foto no lugar do atendimento técnico Claro:** Substituída a parte do atendimento técnico Claro pela foto enviada.
-* **Topo superior direito somente com ícone:** Removida a palavra no canto superior direito, deixando apenas o ícone.
-* **Link Reconhecimento:** Adicionado o link **Reconhecimento** entre **Dicas** e **Links** na parte final.
+* **Topo superior direito:** Mantido apenas o ícone enviado, sem elementos adicionais.
+* **Parte da foto:** Removida a borda vermelha lateral à esquerda da foto.
+* **Rodapé de navegação:** Removido o link `Links` no fim da página.
 
 ## Identificação Técnica
 
 * **Criado por:** Fernando Sato
-* **Versão atual:** 1.3 — 30/11/2026 03:01
+* **Versão atual:** 1.4 — 30/11/2026 03:12

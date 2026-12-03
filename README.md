@@ -1,8 +1,8 @@
-# Menu de Navegação
+# Avaliação do Atendimento Técnico — HTML Atualizado (v2)
 
-Estrutura HTML com submenu expansível para **Reconhecimento** e **Dicas**.
+Página HTML em tema escuro com navegação principal, submenu expansível em **Dicas** e guia passo a passo para avaliação no aplicativo **Minha Claro**.
 
-## Links e rotas configurados
+## Rotas configuradas no menu
 
 * **Reconhecimento**: `https://satoclaro.github.io/reconhecimento/`
 * **Dicas** (abre o submenu ao clicar/apertar):
@@ -11,9 +11,5 @@ Estrutura HTML com submenu expansível para **Reconhecimento** e **Dicas**.
 
 ## Arquivos incluídos no pacote
 
-* `index.html`: página/bloco com marcação HTML, estilos em tema escuro e script de alternância do submenu.
-* `README.md`: documentação de referência da estrutura e dos links.
-
-## Atualizações
-
-A partir desta atualização, cada nova alteração gerará o `index.html`, o `README.md` e o pacote `.zip` correspondente.
+* `index.html`: página completa com estrutura de avaliação, navegação com submenu expansível em **Dicas** e estilos em tema escuro.
+* `README.md`: documentação atualizada desta versão.

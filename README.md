@@ -1,23 +1,27 @@
-# Guia Passo a Passo — Avaliação no Aplicativo Minha Claro
+# Página de Avaliação - Técnico Fernando Massahiro Sato
 
-Página web informativa e responsiva criada para orientar os clientes sobre como avaliar o atendimento técnico realizado no aplicativo **Minha Claro** e oferecer contato direto via WhatsApp.
+Página web responsiva desenvolvida para orientar clientes sobre como realizar a avaliação do atendimento técnico no aplicativo **Minha Claro**, além de disponibilizar contato direto via WhatsApp e acesso rápido a conteúdos úteis.
 
-## Conteúdo do Pacote
+## Funcionalidades
 
-* `index.html`: Página web de arquivo único contendo toda a estrutura HTML, estilização CSS responsiva, foto e ícone embutidos e interatividade JavaScript.
-* `README.md`: Documentação de uso, estrutura e histórico de versões do projeto.
+- **Apresentação do Técnico:** Identificação visual com destaque para o atendimento realizado.
+- **Guia Passo a Passo:** Instruções ilustradas em 5 etapas para avaliar a visita técnica no app **Minha Claro** (nota de 9 a 10).
+- **Simulação Interativa do App:** Prévia visual da tela de avaliação com estrelas clicáveis.
+- **Contato Direto via WhatsApp:** Campo de mensagem editável que abre conversa diretamente no WhatsApp do técnico.
+- **Menu de Links Úteis no Rodapé:**
+  - **Dicas:** Ao clicar, expande um submenu logo abaixo contendo:
+    - [Ativar Streaming](https://satoclaro.github.io/dicas/ativar/)
+    - [Diferença entre Coaxial (HFC) e Fibra (GPon)](https://satoclaro.github.io/dicas/diferenca/)
+  - **Reconhecimento:** Direciona para [https://satoclaro.github.io/reconhecimento/](https://satoclaro.github.io/reconhecimento/).
 
-## Alterações Realizadas (Versão 1.5)
+## Histórico de Atualizações
 
-* **Topo superior direito:** Substituído o ícone do canto superior direito pela nova imagem enviada (`1000056104_2.png`) embutida em Base64 com recorte circular (`border-radius: 50%`).
+- **Versão 1.6 (03/12/2026):**
+  - Atualizado o link **Reconhecimento** no rodapé para `https://satoclaro.github.io/reconhecimento/`.
+  - Adicionado submenu expansível ao clicar no botão **Dicas** com os links **Ativar Streaming** (`https://satoclaro.github.io/dicas/ativar/`) e **Diferença entre Coaxial (HFC) e Fibra (GPon)** (`https://satoclaro.github.io/dicas/diferenca/`).
+- **Versão 1.5 (30/11/2026):**
+  - Versão base com guia de avaliação, integração com WhatsApp e navegação inferior.
 
-## Histórico Anterior (Versão 1.4)
+## Autor
 
-* **Topo superior direito:** Mantido apenas o ícone enviado, sem elementos adicionais.
-* **Parte da foto:** Removida a borda vermelha lateral à esquerda da foto.
-* **Rodapé de navegação:** Removido o link `Links` no fim da página.
-
-## Identificação Técnica
-
-* **Criado por:** Fernando Sato
-* **Versão atual:** 1.5 — 30/11/2026 09:50
+Criado por **Fernando Massahiro Sato**.

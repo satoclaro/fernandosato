@@ -582,6 +582,13 @@
       background: #141416;
       padding: 16px 20px;
       display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .bottom-links-row {
+      display: flex;
       justify-content: center;
       gap: 16px;
       flex-wrap: wrap;
@@ -591,17 +598,65 @@
       background: #242428;
       color: #ffffff;
       text-decoration: none;
+      font-family: 'Montserrat', sans-serif;
       font-weight: 700;
       font-size: 0.88rem;
       padding: 10px 26px;
       border-radius: 10px;
       border: 1px solid #38383f;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
       transition: background 0.2s, border-color 0.2s;
     }
 
-    .footer-nav-link:hover {
+    .footer-nav-link:hover,
+    .footer-nav-link.active {
       background: var(--claro-red);
       border-color: var(--claro-red);
+    }
+
+    .dicas-submenu {
+      display: none;
+      flex-direction: column;
+      align-items: stretch;
+      gap: 8px;
+      width: 100%;
+      max-width: 460px;
+      background: #1d1d22;
+      padding: 12px;
+      border-radius: 12px;
+      border: 1px solid #32323a;
+      animation: fadeInSubmenu 0.2s ease;
+    }
+
+    .dicas-submenu.open {
+      display: flex;
+    }
+
+    .dicas-submenu-link {
+      background: #292930;
+      color: #ffffff;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.84rem;
+      padding: 11px 16px;
+      border-radius: 8px;
+      border: 1px solid #3c3c46;
+      text-align: center;
+      transition: background 0.2s, border-color 0.2s, transform 0.15s;
+    }
+
+    .dicas-submenu-link:hover {
+      background: var(--claro-red);
+      border-color: var(--claro-red);
+      transform: translateY(-1px);
+    }
+
+    @keyframes fadeInSubmenu {
+      from { opacity: 0; transform: translateY(-6px); }
+      to { opacity: 1; transform: translateY(0); }
     }
 
     /* RODAPÉ ESTÁTICO */
@@ -839,13 +894,19 @@
 
     <!-- LINKS NO FIM DA PÁGINA -->
     <nav class="bottom-links-bar" aria-label="Links úteis">
-      <a href="#dicas" class="footer-nav-link">Dicas</a>
-      <a href="#reconhecimento" class="footer-nav-link">Reconhecimento</a>
+      <div class="bottom-links-row">
+        <a href="#dicas" id="dicasToggleBtn" class="footer-nav-link" aria-expanded="false" aria-controls="dicasSubmenu">Dicas ▾</a>
+        <a href="https://satoclaro.github.io/reconhecimento/" class="footer-nav-link" target="_blank" rel="noopener noreferrer">Reconhecimento</a>
+      </div>
+      <div id="dicasSubmenu" class="dicas-submenu" role="region" aria-label="Submenu de Dicas">
+        <a href="https://satoclaro.github.io/dicas/ativar/" class="dicas-submenu-link" target="_blank" rel="noopener noreferrer">Ativar Streaming</a>
+        <a href="https://satoclaro.github.io/dicas/diferenca/" class="dicas-submenu-link" target="_blank" rel="noopener noreferrer">Diferença entre Coaxial (HFC) e Fibra (GPon)</a>
+      </div>
     </nav>
 
     <!-- RODAPÉ ESTÁTICO ATUALIZADO -->
     <footer class="static-footer">
-      Criado por: Fernando Sato - Versão 1.5 - 30/11/2026 09:50
+      Criado por: Fernando Sato - Versão 1.6 - 03/12/2026 02:10
     </footer>
   </main>
 
@@ -876,6 +937,17 @@
         : 'Olá Fernando! Gostaria de falar sobre o atendimento técnico.';
       const url = `https://wa.me/${phone}?text=${encodeURIComponent(msg)}`;
       window.open(url, '_blank', 'noopener,noreferrer');
+    });
+
+    const dicasToggleBtn = document.getElementById('dicasToggleBtn');
+    const dicasSubmenu = document.getElementById('dicasSubmenu');
+
+    dicasToggleBtn.addEventListener('click', (e) => {
+      e.preventDefault();
+      const isOpen = dicasSubmenu.classList.toggle('open');
+      dicasToggleBtn.classList.toggle('active', isOpen);
+      dicasToggleBtn.setAttribute('aria-expanded', String(isOpen));
+      dicasToggleBtn.textContent = isOpen ? 'Dicas ▴' : 'Dicas ▾';
     });
   </script>
 </body>
